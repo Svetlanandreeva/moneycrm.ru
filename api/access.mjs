@@ -1,5 +1,6 @@
 import { createHash, createHmac, randomBytes, timingSafeEqual } from 'node:crypto';
 import app from '../server/private-app.mjs';
+import { syncBudget } from '../server/budget-sync.mjs';
 
 const COOKIE='__Host-moneycrm-session';
 const TTL=365*24*60*60;
@@ -35,6 +36,7 @@ export default async function handler(req,res){
  res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'");
  const password=process.env.MONEYCRM_PASSWORD;
  if(!password||password.length<16||password.length>256)return send(res,503,login('Доступ ещё не настроен владельцем.',true));
+ if(new URL(req.url||'/api/access','https://moneycrm.invalid').searchParams.get('sync')==='1') return syncBudget(req,res,valid(req,password));
  if(req.method==='GET'){
   if(!valid(req,password))return send(res,200,login());
   return send(res,200,app);
