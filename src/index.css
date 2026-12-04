@@ -235,3 +235,86 @@ input {
   font-weight: 800;
   letter-spacing: -0.02em;
 }
+
+
+/* MoneyCRM Lime — approved dashboard design */
+:root{--background:#e2e4e9;--foreground:#141619;--card:#fff;--card-foreground:#141619;--primary:#d7ff00;--primary-foreground:#111;--secondary:#f0f1f3;--secondary-foreground:#535960;--muted:#f1f2f4;--muted-foreground:#646a74;--accent:#d7ff00;--accent-foreground:#111;--border:#e4e6eb;--ring:#7481ee;--radius:24px}
+body{background:#e2e4e9;color:#141619}
+.lime-app{min-height:100dvh;max-width:1080px;margin:auto;display:flex;flex-direction:column;position:relative;font-family:Inter,system-ui,sans-serif;color:#141619}
+.lime-header{position:sticky;top:0;z-index:40;background:rgba(226,228,233,.96);backdrop-filter:blur(18px);padding:max(15px,env(safe-area-inset-top)) 24px 12px}
+.lime-header-top,.lime-header-actions{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lime-header-top h1{font-size:clamp(28px,5vw,43px);font-weight:900;line-height:1.04;letter-spacing:-.06em;margin:4px 0 12px}
+.lime-header-top p{font-size:11px;color:#686e78;margin:0}
+.lime-header-button,.lime-header-actions>div>button{width:44px!important;height:44px!important;border-radius:17px!important;border:none!important;background:#fff!important;color:#141619;display:grid;place-items:center;cursor:pointer}
+.lime-context{display:flex;gap:7px;overflow-x:auto;padding:3px 0}
+.lime-context button{white-space:nowrap;display:flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:10px 15px;background:#fff;color:#30343b;font-size:12px;font-weight:650;cursor:pointer}
+.lime-context button.active{background:#d7ff00;color:#111}
+.lime-main{flex:1;min-width:0;padding:14px 24px 135px}
+.lime-overview,.lime-details{display:flex;flex-direction:column;gap:14px}
+.lime-welcome{display:flex;gap:10px;align-items:center;max-width:540px}
+.lime-avatar,.lime-row-icon{display:grid;place-items:center;background:white;border-radius:50%;width:48px;height:48px;flex-shrink:0}
+.lime-avatar{width:63px;height:63px}
+.lime-greeting{background:#d7ff00;border-radius:999px;display:flex;flex:1;align-items:center;justify-content:space-between;padding:12px 21px;min-height:63px;gap:10px}
+.lime-greeting strong{font-size:19px;font-weight:850;display:block;letter-spacing:-.04em}
+.lime-greeting small{font-size:12px;color:#4f6000;display:block}
+.lime-greeting button{border:0;background:transparent;color:#151515;font-weight:900;cursor:pointer;min-height:36px}
+.lime-dashboard{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,1fr);gap:14px;align-items:stretch}
+.lime-card{background:#fff;border:0;border-radius:32px;padding:22px;min-width:0;box-shadow:0 10px 32px rgba(37,44,58,.045)}
+.lime-card-head{display:flex;align-items:center;gap:11px;margin-bottom:16px}
+.lime-card-head>svg{flex-shrink:0}
+.lime-card-head>div{flex:1;min-width:0}
+.lime-card h2{font-size:19px;line-height:1.16;font-weight:850;letter-spacing:-.045em;margin:0}
+.lime-card p{color:#626976;font-size:12px;margin:5px 0 0}
+.lime-circle-button{border:0;border-radius:50%;width:36px;height:36px;background:#151619;color:white;display:grid;place-items:center;flex-shrink:0;cursor:pointer}
+.lime-total{padding:10px 6px 19px;display:grid;gap:4px}
+.lime-total small,.lime-total span{font-size:12px;color:#616976}
+.lime-total strong{font-size:clamp(28px,4vw,48px);font-weight:900;line-height:1.12;letter-spacing:-.055em;overflow-wrap:anywhere}
+.lime-rows{display:grid;gap:9px}
+.lime-summary-row{display:flex;align-items:center;gap:11px;min-width:0;width:100%;border:0;border-radius:26px;padding:11px 12px;background:#f0f1f3;color:#151619;text-align:left;cursor:pointer}
+.lime-row-copy{flex:1;min-width:0;display:grid;gap:2px}
+.lime-row-copy strong{font-size:14px;font-weight:750;line-height:1.2}
+.lime-row-copy small{color:#666d78;font-size:11px}
+.lime-row-value{font-size:13px;font-weight:750;max-width:36%;text-align:right;overflow-wrap:anywhere}
+.lime-summary-row>svg{flex-shrink:0}
+.lime-side{display:grid;grid-template-rows:auto 1fr;gap:14px}
+.lime-gauge{position:relative;max-width:255px;margin:0 auto}
+.lime-gauge svg{width:100%;display:block}
+.lime-gauge>div{position:absolute;inset:48% 0 auto;display:grid;gap:3px;text-align:center}
+.lime-gauge strong{font-size:clamp(15px,2.4vw,26px);font-weight:850;letter-spacing:-.04em}
+.lime-gauge small{font-size:12px;color:#656c77}
+.lime-chart-label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;color:#626976}
+.lime-chart-label strong{font-size:17px;color:#151619}
+.lime-payment{background:#9dbaff;text-align:left;color:#111;cursor:pointer;width:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:7px}
+.lime-payment-top{display:flex;justify-content:space-between;align-items:center;width:100%;margin-bottom:6px}
+.lime-payment strong{font-size:23px;font-weight:850;letter-spacing:-.045em;overflow-wrap:anywhere}
+.lime-payment p{color:#31456b}
+.lime-reserve{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+.lime-reserve>div{flex:1;min-width:130px;display:grid;gap:3px}
+.lime-reserve small{font-size:12px;color:#626976}
+.lime-reserve strong{font-size:18px;font-weight:800}
+.lime-nav{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:calc(100% - 24px);max-width:620px;display:flex;gap:4px;padding:7px;background:rgba(255,255,255,.97);border-radius:29px;box-shadow:0 8px 40px #3338;z-index:40}
+.lime-nav button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:10px 3px;border:0;border-radius:22px;background:transparent;color:#5e6570;cursor:pointer;font-size:11px;font-weight:650}
+.lime-nav button.active{color:#111;background:#d7ff00;font-weight:800}
+.lime-error{background:#fff5e3;border-radius:16px;padding:12px;font-size:13px}
+.lime-error button{font-weight:750;text-decoration:underline}
+#lime-payments,#lime-transactions{scroll-margin-top:155px}
+.lime-app button:focus-visible{outline:2px solid #5366db;outline-offset:3px}
+/* Existing feature screens retain their logic and get light surfaces. React serializes inline hex colors as rgb. */
+.lime-app :is(div,section,button,form,input,select,textarea)[style*="background: rgb(20, 22, 28)"],.lime-app :is(div,section,button)[style*="background: rgb(17, 19, 24)"]{background:#fff!important;border-color:#e4e6eb!important}
+.lime-app :is(div,section,button,form,input,select,textarea)[style*="background: rgb(16, 18, 24)"],.lime-app :is(div,section,button,input,select,textarea)[style*="background: rgb(13, 15, 20)"],.lime-app :is(div,section,button)[style*="background: rgb(24, 27, 34)"],.lime-app :is(div,section,button)[style*="background: rgb(15, 17, 22)"],.lime-app :is(div,section,button)[style*="background: rgb(23, 26, 33)"]{background:#f0f1f4!important;border-color:#dfe2e7!important}
+.lime-app [style*="color: rgb(229, 231, 235)"],.lime-app [style*="color: rgb(240, 240, 240)"],.lime-app [style*="color: rgb(212, 215, 220)"],.lime-app [style*="color: rgb(170, 177, 189)"],.lime-app [style*="color: rgb(156, 163, 175)"]{color:#24272c!important}
+.lime-app [style*="color: rgb(228, 240, 48)"]{color:#566800!important}
+.lime-app [style*="background: rgb(228, 240, 48)"]{background:#d7ff00!important}
+.lime-app [style*="border-bottom: 1px solid rgb(30, 32, 40)"]{border-bottom-color:#e4e6eb!important}
+.lime-app .lime-details>div,.lime-app .lime-details>section{min-width:0}
+.lime-app input,.lime-app select,.lime-app textarea{max-width:100%}
+.auth-page{background:#e2e4e9;color:#151619}
+.auth-card{background:white;border:0;box-shadow:0 12px 40px #32384514}
+.auth-field>div{background:#f0f1f3;border-color:#dfe2e7}
+.auth-field input{color:#151619}
+.auth-primary,.brand-mark{background:#d7ff00}
+.auth-loading{background:#e2e4e9;color:#151619}
+.auth-message{background:#f1f2f4;border-color:#e2e4e8;color:#383b42}
+@media(min-width:740px){.lime-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+@media(max-width:680px){.lime-header{padding-left:14px;padding-right:14px}.lime-main{padding:10px 12px 130px}.lime-context button{padding:9px 11px;font-size:11px}.lime-dashboard{grid-template-columns:1fr}.lime-side{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:10px}.lime-card{padding:16px;border-radius:26px}.lime-card h2{font-size:16px}.lime-card-head{gap:7px;margin-bottom:12px}.lime-card-head>svg{width:21px}.lime-summary-row{gap:8px;padding:10px}.lime-row-icon{width:39px;height:39px}.lime-row-copy strong{font-size:13px}.lime-row-copy small{font-size:10px}.lime-row-value{font-size:12px}.lime-payment strong{font-size:18px}.lime-payment p{font-size:11px}.lime-chart-label{font-size:10px}.lime-gauge small{font-size:10px}.lime-reserve{gap:10px}.lime-nav{padding:6px}.lime-nav button{font-size:10px}.lime-avatar{width:54px;height:54px}.lime-greeting{min-height:54px;padding:10px 16px}}
+@media(max-width:360px){.lime-side{grid-template-columns:1fr}.lime-summary-row .lime-row-copy small{display:none}.lime-context button{padding:8px}.lime-context svg{display:none}}

@@ -42,7 +42,7 @@ function dueLabel(date: string) {
   return `${formatted} · через ${days} дн.`
 }
 
-export function RecurringPaymentsCard({ ctx, show }: { ctx: FinanceContext; show: boolean }) {
+export function RecurringPaymentsCard({ ctx, show, onChange }: { ctx: FinanceContext; show: boolean; onChange?: () => void }) {
   const [bundle, setBundle] = useState<RecurringPaymentsBundle>(EMPTY)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
@@ -132,6 +132,7 @@ export function RecurringPaymentsCard({ ctx, show }: { ctx: FinanceContext; show
       setAccountId('')
       setOpen(false)
       await load()
+      onChange?.()
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Не удалось создать платёж')
     } finally {
@@ -145,6 +146,7 @@ export function RecurringPaymentsCard({ ctx, show }: { ctx: FinanceContext; show
     try {
       await markRecurringPaymentPaid(payment.id, Boolean(payment.account_id))
       await load()
+      onChange?.()
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Не удалось отметить платёж')
     } finally {

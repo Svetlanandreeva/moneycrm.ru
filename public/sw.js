@@ -1,4 +1,4 @@
-const CACHE_NAME = 'moneycrm-shell-v1'
+const CACHE_NAME = 'moneycrm-shell-v2'
 const APP_SHELL = ['/', '/manifest.webmanifest', '/moneycrm-icon.svg']
 
 self.addEventListener('install', event => {

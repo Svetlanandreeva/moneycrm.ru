@@ -58,10 +58,10 @@ function MoneyCRMApp() {
   }, [])
 
   return (
-    <div style={{ minHeight: '100vh', maxWidth: 480, margin: '0 auto', background: '#0c0d10', color: '#f0f0f0', fontFamily: 'Inter, sans-serif', position: 'relative', display: 'flex', flexDirection: 'column' }}>
+    <div className="lime-app">
       <AppHeader ctx={ctx} setCtx={value => setCtx(value as FinanceContext)} show={show} toggleShow={() => setShow(value => !value)} />
-      <main style={{ flex: 1, padding: '16px 16px 100px' }}>
-        {nav === 'overview' && <OverviewScreen key={`overview-${ctx}-${dataRevision}`} show={show} onToggleShow={() => setShow(value => !value)} ctx={ctx} />}
+      <main className="lime-main">
+        {nav === 'overview' && <OverviewScreen key={`overview-${ctx}-${dataRevision}`} show={show} onToggleShow={() => setShow(value => !value)} ctx={ctx} onNavigate={setNav} />}
         {nav === 'money' && <MoneyScreen key={`money-${ctx}-${dataRevision}`} show={show} ctx={ctx} />}
         {nav === 'projects' && <ProjectsHub key={`projects-${dataRevision}`} />}
         {nav === 'goals' && <Placeholder label="Цели и накопления" />}
