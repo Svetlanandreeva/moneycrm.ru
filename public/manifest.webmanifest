@@ -1,21 +1,19 @@
 {
-  "name": "MoneyCRM",
-  "short_name": "MoneyCRM",
-  "description": "Финансовая система для личных, семейных и бизнес-денег.",
-  "lang": "ru",
-  "start_url": "/?source=pwa",
+  "name": "Мои финансы",
+  "short_name": "Финансы",
+  "id": "/",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#e2e4e9",
-  "theme_color": "#e2e4e9",
-  "categories": ["finance", "business", "productivity"],
+  "background_color": "#e1e3e7",
+  "theme_color": "#e1e3e7",
+  "lang": "ru",
   "icons": [
     {
       "src": "/moneycrm-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
